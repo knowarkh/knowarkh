@@ -29,7 +29,7 @@ En parallèle des dépôts publics, je développe et maintiens plusieurs applica
 
 * **StageCleared** — Carnet de suivi jeu vidéo *local-first* : watchlist, radar de sorties, notation centésimale avec écart critique et rétrospectives GOTY.
 * **InnerSleeve** — Compagnon musical dédié aux passionnés de supports physiques et de son : crédits studio, filiation de samples et configurations d'écoute.
-* **Et d'autres** Applications web & PWAs privées en TypeScript.
+* **Et d'autres** — applications web & PWAs privées en TypeScript.
 
 ---
 
