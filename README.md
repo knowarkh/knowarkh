@@ -4,11 +4,9 @@
 
 **Développeur Full-Stack** basé en Bretagne — je conçois des applications web interactives, des PWAs local-first et des expériences 3D sur mon temps libre.
 
-[![Portfolio & Démos](https://img.shields.io/badge/Vitrine%20Live-arkhworks.com-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://arkhworks.com/)
+[![Portfolio & Démos](https://img.shields.io/badge/Vitrine%20Live-arkhworks.com-0f172a?style=for-the-badge&logo=rocket&logoColor=white)](https://arkhworks.com/)
 &nbsp;
-<!-- PRIVATE_REPOS_START -->
-![Dépôts privés](https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20priv%C3%A9s-3-1e293b?style=for-the-badge&logo=github)
-<!-- PRIVATE_REPOS_END -->
+![Dépôts privés](https://img.shields.io/badge/D%C3%A9p%C3%B4ts%20priv%C3%A9s-quelques%20uns%20!-1e293b?style=for-the-badge&logo=github)
 
 </div>
 
